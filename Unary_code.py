@@ -43,6 +43,10 @@ def Unary_code_dec(B, n:int, q:int):
   print("Z", Z)
 
   # 課題5-2 この後を作成
+  X = Share().const(n, 0, q)
+  X[0] = Z[0]
+  for i in range(1, n):
+    X[i] = Z[i] - Z[i-1] - 1
   
 
   return X

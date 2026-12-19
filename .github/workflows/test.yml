@@ -1,4 +1,4 @@
-name: Task 5-1
+name: Tasks 5-1 and 5-2
 on: [push, workflow_dispatch]
 permissions:
   contents: read
@@ -12,3 +12,5 @@ jobs:
           python-version: '3.10'
       - run: python -m pip install csclib==202607311
       - run: python test_5_1.py
+      - run: python test_5_2.py
+      - run: python Unary_code.py
