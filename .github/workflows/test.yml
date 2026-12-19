@@ -1,4 +1,4 @@
-name: Tasks 5-1 and 5-2
+name: Tasks 5-1 to 5-3
 on: [push, workflow_dispatch]
 permissions:
   contents: read
@@ -14,3 +14,5 @@ jobs:
       - run: python test_5_1.py
       - run: python test_5_2.py
       - run: python Unary_code.py
+      - run: python test_5_3.py
+      - run: python log.py
